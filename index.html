@@ -59,16 +59,16 @@
 <body>
     <h1>🎉 Happy New Year 2027! 🎉</h1>
     <div class="message">
-        <p>Dear <span id="recipient">Gopal</span>,</p>
+        <p>Dear <span id="recipient">Friend</span>,</p>
         <p>Wishing you happiness, success, and prosperity in 2027!</p>
     </div>
 
     <script>
         const params = new URLSearchParams(window.location.search);
         const requestedName = params.get("name") || params.get("username") || params.get("user");
-        const recipient = requestedName ? requestedName.trim().slice(0, 50) : "Gopal";
+        const recipient = requestedName ? requestedName.trim().slice(0, 50) : "Friend";
 
-        document.getElementById("recipient").textContent = recipient || "Gopal";
+        document.getElementById("recipient").textContent = recipient || "Friend";
     </script>
 </body>
 </html>
